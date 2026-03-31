@@ -1,0 +1,5 @@
+{
+  "name": "SKU 图片管理与批量导出助手",
+  "description": "一个专业的电商工具，支持上传包含 SKU、主图及换行分隔副图的 Excel/CSV 表格。提供图片自动解析、网格预览，并支持将所有图片按 SKU_1, SKU_2 顺序命名并批量打包导出为 ZIP。",
+  "requestFramePermissions": []
+}
